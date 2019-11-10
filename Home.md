@@ -1,1 +1,2 @@
-Welcome to the ISO-II-Alumavic wiki!
+Bienvenido a la wiki de Alumavic (ISOII C02).
+
