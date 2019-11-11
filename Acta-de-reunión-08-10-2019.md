@@ -7,6 +7,6 @@
 
 **ORDEN DEL DÍA**
 
-*Creación de GitHub de empresa
-*Configuracion de GitHub en IntelliJ 
+* Creación de GitHub de empresa
+* Configuracion de GitHub en IntelliJ 
 
