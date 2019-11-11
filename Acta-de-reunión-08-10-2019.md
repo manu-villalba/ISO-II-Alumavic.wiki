@@ -2,7 +2,7 @@
 
 * Manuel Villalba Montalbán
 * Luis Pajarero Reina
-* Angel Villaseñor
+* Angel Villaseñor Gómez
 * Víctor Lozano Moreno
 
 **ORDEN DEL DÍA**
