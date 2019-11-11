@@ -1,9 +1,9 @@
 **ASISTENTES**
 
-*Manuel Villalba Montalbán
-*Luis Pajarero Reina
-*Angel Villaseñor
-*Víctor Lozano Moreno
+* Manuel Villalba Montalbán
+* Luis Pajarero Reina
+* Angel Villaseñor
+* Víctor Lozano Moreno
 
 **ORDEN DEL DÍA**
 
