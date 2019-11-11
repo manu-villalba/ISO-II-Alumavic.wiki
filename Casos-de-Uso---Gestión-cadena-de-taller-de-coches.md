@@ -18,6 +18,6 @@ Si tenemos que hacer alguna prioridad en este nivel, _Box, Almacén y Control de
 
 **Pago y liberación del box**
 
-##Prioridad baja:
+## Prioridad baja:
 
 **Realización de estadísticas**
