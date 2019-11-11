@@ -22,6 +22,6 @@ Si tenemos que hacer alguna prioridad en este nivel, _Box, Almacén y Control de
 
 **Realización de estadísticas**
 
-### Iteraciones
+# Iteraciones
 
 Cada uno de los casos de usos equivale a una iteración, más una iteración cero de inicio y elaboración, y una iteración de transición final.
