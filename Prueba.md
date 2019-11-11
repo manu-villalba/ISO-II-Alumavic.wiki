@@ -1,1 +1,0 @@
-![](https://cdn2.traveler.es/uploads/images/thumbs/es/trav/3/s/2019/39/gatos_463_940x705.jpg)
