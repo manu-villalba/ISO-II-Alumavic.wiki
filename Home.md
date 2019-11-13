@@ -24,8 +24,8 @@ Durante el proyecto los integrantes del grupo que no estén trabajando sobre el 
 
 ![imagen](https://user-images.githubusercontent.com/56311421/68798257-5cacbd00-0656-11ea-913e-8e046453f048.png)
 
-**Coste total del proyecto:** 5240€
+**Coste total del proyecto:** 5240€.
 
-**Horas empleadas en el proyecto:** 168 Horas
+**Horas empleadas en el proyecto:** 168 Horas.
 
-**Finalización del proyecto:** 26/11/2019 con posibles retrasos debido a riesgos no esperados
+**Finalización del proyecto:** 26/11/2019 con posibles retrasos debido a riesgos no esperados, con una estimación de 3 días por dichos riesgos.
