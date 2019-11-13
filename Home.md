@@ -15,3 +15,15 @@ Dado el enunciado de práctica anterior, el grupo C-02 de la asignatura ISO-II, 
 
 Para más información sobre los casos de uso:
 [Wiki Casos de Uso Gestión de cadena de talleres](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Casos-de-Uso---Gesti%C3%B3n-cadena-de-taller-de-coches)
+
+## Planificación:
+
+Como bien indicamos en nuestra página web en el apartado de estructura, nuestro sueldo mensual es de 10.000€/mes por persona, como nuestra jornada laboral es de semana completa 8 horas al día, tenemos como resultado unas 240 horas mensuales pagadas a 40€ brutos.
+
+Durante el proyecto los integrantes del grupo que no estén trabajando sobre el mismo, están efectuando tareas independientes relacionadas con la empresa que no se reflejan en el presupuesto ni en la planificación.
+
+![imagen](https://user-images.githubusercontent.com/56311421/68798257-5cacbd00-0656-11ea-913e-8e046453f048.png)
+
+**Coste total del proyecto:** 5240€
+**Horas empleadas en el proyecto:** 168 Horas
+**Finalización del proyecto:** 26/11/2019
