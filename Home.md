@@ -13,3 +13,5 @@ Dado el enunciado de práctica anterior, el grupo C-02 de la asignatura ISO-II, 
  - **CD4 Pago y liberación del box:** El Mecánico realiza la la cuenta de la reparación del box asignado. Cuando se completa el pago el Box pasa a estar "libre".
  - **CD5 Realización de estadísticas:** Se recopilarán: tiempo medio de espera para asignar box, tiempo medio de reparación de averías, tiempo medio de ganaración de la cuenta y tiempo medio de preparación para que quede el box libre.
 
+Para más información sobre los casos de uso:
+[Wiki Casos de Uso Gestión de cadena de talleres](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Casos-de-Uso---Gesti%C3%B3n-cadena-de-taller-de-coches)
