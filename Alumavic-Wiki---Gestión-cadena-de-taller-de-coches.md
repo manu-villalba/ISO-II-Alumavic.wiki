@@ -9,8 +9,8 @@ Dado el enunciado de práctica anterior, el grupo C-02 de la asignatura ISO-II, 
 ### Especificación requisitos usuario
  - **CD1 Reserva de boxes:** Los clientes pueden llamar para reservar un Box. El Jefe de taller es el encargado de controlar que los clientes lleguen a tiempo (si exceden 20 min de su reserva es cancelada) para mantener los boxes activos. Los boxes tienen diferentes estados (libre, reservado, ocupado, pidiendo, en espera, servidos, eserando, pagando y en preparación). Además se guardará el registro de boxes.
  - **CD2 Box, Almacén y Control de piezas de respuestas:** Se realiza una predicción de las piezas más utilziadas. Se actualiza el almacén en los boxes. El almacen realiza pedidos automáticos en base a un umbral por piezas consumidas.
- - **CD4 Pago y liberación del box:** El Mecánico realiza la la cuenta de la reparación del box asignado. Cuando se completa el pago el Box pasa a estar "libre".
  - **CD3 Pedidos de piezas de recambio:** Los mecánicos seleccionan el Box en el que están trabajando y eligen (tras inspección) una serie de piezas que creen que van a utulizar en la reparación.
+ - **CD4 Pago y liberación del box:** El Mecánico realiza la la cuenta de la reparación del box asignado. Cuando se completa el pago el Box pasa a estar "libre".
  - **CD5 Realización de estadísticas:** Se recopilarán: tiempo medio de espera para asignar box, tiempo medio de reparación de averías, tiempo medio de ganaración de la cuenta y tiempo medio de preparación para que quede el box libre.
 
 
