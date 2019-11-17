@@ -28,7 +28,9 @@ Durante el proyecto los integrantes del grupo que no estén trabajando sobre el 
 
 **Horas empleadas en el proyecto:** 168 Horas.
 
-**Finalización del proyecto:** 26/11/2019 con posibles retrasos debido a riesgos no esperados, con una estimación de 3 días por dichos riesgos.
+**Finalización del proyecto:** 26/11/2019 con posibles retrasos debido a riesgos no esperados, con un margen de maniobra de 3 días antes de la entrega.
+
+Cabe destacar que las dos primeras iteraciones son de mayor duración porque se estimó un riesgo debido al proceso de adaptación con el modelo trabajo que se está enseñando en la asignatura.
 
 ## Iteración 1:
 
