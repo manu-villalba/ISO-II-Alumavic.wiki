@@ -42,4 +42,4 @@ Puedes consultar su documentación en [Iteracion 1](https://github.com/manuvilla
 
 La iteración ha sido finalizada en el plazo estimado, siendo aprobada la pull request por el coordinador del grupo en el commit [Aprobada Pull Request Iteración 2]
 
-Puedes consultar su documentación en [Iteracion 2], toda la información detallada relacionada con requisitos, análisis y diseño en el Visual Paradigm subido en [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz) y la implementación y testing en este [repositorio](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki).
+Puedes consultar su documentación en [Iteracion 2](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-2), toda la información detallada relacionada con requisitos, análisis y diseño en el Visual Paradigm subido en [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz) y la implementación y testing en este [repositorio](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki).
