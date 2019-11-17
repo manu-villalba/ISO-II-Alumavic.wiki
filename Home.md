@@ -29,3 +29,6 @@ Durante el proyecto los integrantes del grupo que no estén trabajando sobre el 
 **Horas empleadas en el proyecto:** 168 Horas.
 
 **Finalización del proyecto:** 26/11/2019 con posibles retrasos debido a riesgos no esperados, con una estimación de 3 días por dichos riesgos.
+
+##Iteración 1:
+La iteración ha sido finalizada en el plazo estimado.Puedes consultar su documentación en [Iteracion 1](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-1).
