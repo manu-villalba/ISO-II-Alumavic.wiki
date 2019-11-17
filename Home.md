@@ -14,7 +14,7 @@ Dado el enunciado de práctica anterior, el grupo C-02 de la asignatura ISO-II, 
  - **CD5 Realización de estadísticas:** Se recopilarán: tiempo medio de espera para asignar box, tiempo medio de reparación de averías, tiempo medio de ganaración de la cuenta y tiempo medio de preparación para que quede el box libre.
 
 Para más información sobre los casos de uso:
-[Wiki Casos de Uso Gestión de cadena de talleres](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Casos-de-Uso---Gesti%C3%B3n-cadena-de-taller-de-coches)
+[Wiki Casos de Uso Gestión de cadena de talleres](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Casos-de-Uso:-Gesti%C3%B3n-de-cadena-de-taller-de-coches)
 
 ## Planificación:
 
