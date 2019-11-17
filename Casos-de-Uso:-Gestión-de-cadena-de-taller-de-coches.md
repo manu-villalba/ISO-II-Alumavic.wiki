@@ -1,4 +1,4 @@
-![Caso de Usos](https://user-images.githubusercontent.com/56063961/68611371-3ce09200-04ba-11ea-941a-9d0d78248c69.JPG)
+![Caso de Usos](https://user-images.githubusercontent.com/56063961/69007635-bb1cb880-0940-11ea-9b45-4eb86c09db58.JPG)
 
 # Priorización casos de Uso:
 
