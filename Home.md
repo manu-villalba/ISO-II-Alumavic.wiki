@@ -37,3 +37,9 @@ Cabe destacar que las dos primeras iteraciones son de mayor duración porque se 
 La iteración ha sido finalizada en el plazo estimado, siendo aprobada la pull request por el coordinador del grupo en el commit [Aprobada Pull Request Iteración 1](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/commit/3edf80c1616d304752a4e144614f8b654c755114)
 
 Puedes consultar su documentación en [Iteracion 1](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-1), toda la información detallada relacionada con requisitos, análisis y diseño en el Visual Paradigm subido en [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz) y la implementación y testing en este [repositorio](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki).
+
+## Iteración 2:
+
+La iteración ha sido finalizada en el plazo estimado, siendo aprobada la pull request por el coordinador del grupo en el commit [Aprobada Pull Request Iteración 2]
+
+Puedes consultar su documentación en [Iteracion 2], toda la información detallada relacionada con requisitos, análisis y diseño en el Visual Paradigm subido en [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz) y la implementación y testing en este [repositorio](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki).
