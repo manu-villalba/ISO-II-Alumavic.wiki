@@ -1,1 +1,1 @@
-[it4.pdf](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/files/3868635/it4.pdf)
+![image](https://user-images.githubusercontent.com/56311405/69230968-931f9600-0b88-11ea-8a74-d682c4105076.png)
