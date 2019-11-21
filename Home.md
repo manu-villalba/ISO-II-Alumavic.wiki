@@ -44,5 +44,12 @@ La iteración ha sido finalizada en el plazo estimado, siendo aprobada la pull r
 
 Puedes consultar su documentación en [Iteracion 2](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-2), toda la información detallada relacionada con requisitos, análisis y diseño en el Visual Paradigm subido en [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz) y la implementación junto con el testing en este [repositorio](https://github.com/manuvillalba-uclm/ISO-II-Alumavic).
 
-## Iteración 3: 
+## Iteración 3 e Iteración 4:
+
+Ambas iteraciones se han empezado a la vez, siguiendo la planificación. Debido a un problema de entendimiento durante las iteraciones se han cambiado los autores. Puesto que estamos simulando el desarrollo de un proyecto, pues las únicas medidas que podemos adoptar es cambiar la planificación para que se ajuste a la realidad, ya que el autor de las iteraciones es irrelevante.
+
+Además ambas iteraciones se han retrasado debido a unos riesgos no calculados relacionados con el uso de las herramientas que utilizamos(GitHub y Maven).
+
+
+ 
 
