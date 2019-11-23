@@ -32,17 +32,6 @@ Durante el proyecto los integrantes del grupo que no estén trabajando sobre el 
 
 Cabe destacar que las dos primeras iteraciones son de mayor duración porque se estimó un riesgo debido al proceso de adaptación con el modelo trabajo que se está enseñando en la asignatura.
 
-## ACTUALIZACIÓN DE LA PLANIFICACIÓN
-
-![planificacion 2](https://user-images.githubusercontent.com/56311421/69480724-56fb6800-0e0a-11ea-9b33-18f1681c3496.PNG)
-
-Debido a riesgos implevistos, la planificación ha consumido un día extra, sigue estado en plazo, pero hemos sufrido un aumento de coste del poyecto puesto que ha sido en el momento más crítico de este.
-
-**Coste total del proyecto:** 6520€.
-
-**Horas empleadas en el proyecto:** 216 Horas.
-
-**Finalización del proyecto:** 27/11/2019 con posibles retrasos debido a riesgos no esperados, con un margen de maniobra de 2 días antes de la entrega.
 
 ## Iteración 1:
 
@@ -63,6 +52,17 @@ Ambas iteraciones se han empezado a la vez, siguiendo la planificación. Debido 
 
 Además ambas iteraciones se han retrasado debido a unos riesgos no calculados relacionados con el uso de las herramientas que utilizamos(GitHub y Maven).
 
+## ACTUALIZACIÓN DE LA PLANIFICACIÓN
+
+![planificacion 2](https://user-images.githubusercontent.com/56311421/69480724-56fb6800-0e0a-11ea-9b33-18f1681c3496.PNG)
+
+Debido a riesgos implevistos, la planificación ha consumido un día extra, sigue estado en plazo, pero hemos sufrido un aumento de coste del poyecto puesto que ha sido en el momento más crítico de este.
+
+**Coste total del proyecto:** 6520€.
+
+**Horas empleadas en el proyecto:** 216 Horas.
+
+**Finalización del proyecto:** 27/11/2019 con posibles retrasos debido a riesgos no esperados, con un margen de maniobra de 2 días antes de la entrega.
 
 
  
