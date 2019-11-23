@@ -32,6 +32,18 @@ Durante el proyecto los integrantes del grupo que no estén trabajando sobre el 
 
 Cabe destacar que las dos primeras iteraciones son de mayor duración porque se estimó un riesgo debido al proceso de adaptación con el modelo trabajo que se está enseñando en la asignatura.
 
+## ACTUALIZACIÓN DE LA PLANIFICACIÓN
+
+![planificacion 2](https://user-images.githubusercontent.com/56311421/69480724-56fb6800-0e0a-11ea-9b33-18f1681c3496.PNG)
+
+Debido a riesgos implevistos, la planificación ha consumido un día extra, sigue estado en plazo, pero hemos sufrido un aumento de coste del poyecto puesto que ha sido en el momento más crítico de este.
+
+**Coste total del proyecto:** 6520€.
+
+**Horas empleadas en el proyecto:** 216 Horas.
+
+**Finalización del proyecto:** 27/11/2019 con posibles retrasos debido a riesgos no esperados, con un margen de maniobra de 2 días antes de la entrega.
+
 ## Iteración 1:
 
 La iteración ha sido finalizada en el plazo estimado, siendo aprobada la pull request por el coordinador del grupo en el commit [Aprobada Pull Request Iteración 1](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/pull/1)
