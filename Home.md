@@ -52,7 +52,7 @@ Ambas iteraciones se han empezado a la vez, siguiendo la planificación. Debido 
 
 Además ambas iteraciones se han retrasado debido a unos riesgos no calculados relacionados con el uso de las herramientas que utilizamos(GitHub y Maven).
 
-## ACTUALIZACIÓN DE LA PLANIFICACIÓN
+### ACTUALIZACIÓN DE LA PLANIFICACIÓN
 
 ![planificacion 2](https://user-images.githubusercontent.com/56311421/69480724-56fb6800-0e0a-11ea-9b33-18f1681c3496.PNG)
 
