@@ -64,6 +64,10 @@ Debido a riesgos implevistos, la planificación ha consumido un día extra, sigu
 
 **Finalización del proyecto:** 27/11/2019 con posibles retrasos debido a riesgos no esperados, con un margen de maniobra de 2 días antes de la entrega.
 
+MAVEN DUPLICACIÓN DE CODIGO MAL.
+IMPLEMENTACIÓN?
+FASE DE TRANSICIÓN
+Mejorar un pelín Características calidad
 
  
 
