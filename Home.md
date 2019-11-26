@@ -47,9 +47,10 @@ Puedes consultar su documentación en [Iteracion 2](https://github.com/manuvilla
 
 ## Iteración 3 e Iteración 4:
 
-Puedes consultar su documentación en [iteracion 3](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/pull/6) y [Iteracion 4](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/pull/5), con toda la información detallada relacionada con requisitos, análisis y diseño en el Visual Paradigm subido en [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz)
-Ambas iteraciones se han empezado a la vez, siguiendo la planificación. Debido a un problema de entendimiento durante las iteraciones se han cambiado los autores. Puesto que estamos simulando el desarrollo de un proyecto, pues las únicas medidas que podemos adoptar es cambiar la planificación para que se ajuste a la realidad, ya que el autor de las iteraciones es irrelevante.
+Puedes consultar su documentación en [iteracion 3](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-3) y [Iteracion 4](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-4), con toda la información detallada relacionada con requisitos, análisis y diseño en el Visual Paradigm subido en [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz)
 
+Ambas iteraciones se han empezado a la vez, siguiendo la planificación. Debido a un **problema de entendimiento** durante las iteraciones los autores se intercambiaron las iteraciones. Puesto que estamos simulando el desarrollo de un proyecto, las únicas medidas que podemos adoptar es cambiar la planificación para que se ajuste a la realidad, ya que el autor de las iteraciones, en este proyecto, es irrelevante.
+En un proyecto real, habría que tomar medidas sobre la mala gestión de las iteraciones y también para revisar las vías de comunicación más frecuentemente.
 Además ambas iteraciones se han retrasado debido a unos riesgos no calculados relacionados con el uso de las herramientas que utilizamos(GitHub y Maven).
 
 ### ACTUALIZACIÓN DE LA PLANIFICACIÓN
@@ -64,10 +65,19 @@ Debido a riesgos implevistos, la planificación ha consumido un día extra, sigu
 
 **Finalización del proyecto:** 27/11/2019 con posibles retrasos debido a riesgos no esperados, con un margen de maniobra de 2 días antes de la entrega.
 
-MAVEN DUPLICACIÓN DE CODIGO MAL.
-IMPLEMENTACIÓN?
-FASE DE TRANSICIÓN
-Mejorar un pelín Características calidad
+# **NOTA SOBRE LA ITERACIÓN 3:**
+Debido a un problema de familiarización y entendimiento con Maven, el proyecto ha ido desarrollandose **duplicando las clases entre módulos**, esto además de romper con todas las filosofías y buenas prácticas de dependencia e integración del proyecto, provocará diversos problemas a la hora de hacer Build en proyecto. Esta mala práctica también ha provocado que la Iteración 3 esté compuesta por sólo por clases repetidas, iteración que se nos queda descolgada ya que tenemos que aplicar una de las siguientes soluciones.
+
+# **POSIBLES SOLUCIONES EN UN PROYECTO REAL:**
+
+ - **Mediante Herencia:** Una de las soluciones que se han contemplado en clase de Laboratorio, que resulta menos intrusiva es hacer herencia de aquella clase que se quiere modificar, añadiendo aquellos atributos y/o metodos necesarios.
+
+ - **Correción de la Iteración:** Se avisaría al coordinador de proyecto para que planifique una nueva iteración, o una rectificación con aquella/s clases que se quieran mejorar/rectificar para que cumplan con los requisitos necesarios. La volveran a  implementar aquellas personas del proyecto que lo hicieron por primera vez. Cuando se finalizara se daría un aviso de que las clases han sido corregidas para continuar así con la planificación del proyecto
+ - **Crear una nueva versión:** Pero se incumpliría la norma de integridad ya que no todas las personas del proyecto tendrían la misma versión de clase.
+
+## Iteración 5:
+
+
 
  
 
