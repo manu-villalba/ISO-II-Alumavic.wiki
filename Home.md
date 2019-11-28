@@ -79,6 +79,7 @@ Debido a un problema de familiarización y entendimiento con la herramienta Mave
 
  - **Crear una nueva versión:** Pero se incumpliría la norma de integridad ya que no todas las personas del proyecto tendrían la misma versión de clase.
 
+En esta iteración es cuando el grupo ha entendido realmente el funcionamiento de Maven y su proposito, tomando nota de los errores cometidos para no cometerlos en futuros proyectos.
 En la iteración 7 se intentará aplicar una de estas soluciones para corregir el error.
 
 ## Iteración 5:
