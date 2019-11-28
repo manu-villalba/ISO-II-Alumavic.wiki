@@ -6,7 +6,7 @@
 Dado el enunciado de práctica anterior, el grupo C-02 de la asignatura ISO-II, creó la empresa de desarrollo software [Alumavic - web](https://sites.google.com/view/alumavic/p%C3%A1gina-principal?read_current=1), utilizando Google Sites se implementó su respectiva página web, creándose a su vez este repositorio en Github, en los cuales todos los integrantes del grupo junto al profesor de prácticas Ismael tienen acceso, también se crea el Google Groups.
 
 ## PUD:
-### **FASE INICAL:** Especificación requisitos usuario simplificada.
+# **FASE INICAL:** Especificación requisitos usuario simplificada.
 Mediante el estudio del enunciado del ejercicio, el equipo ha identificado los siguientes requisitos funcionales a desarrollar:
 
  - **CD1 Reserva de boxes:** Los clientes pueden llamar para reservar un Box. El Jefe de taller es el encargado de controlar que los clientes lleguen a tiempo (si exceden 20 min de su reserva es cancelada) para mantener los boxes activos. Los boxes tienen diferentes estados (libre, reservado, ocupado, pidiendo, en espera, servidos, eserando, pagando y en preparación). Además se guardará el registro de boxes.
@@ -18,7 +18,7 @@ Mediante el estudio del enunciado del ejercicio, el equipo ha identificado los s
 Para más información sobre los casos de uso:
 [Wiki Casos de Uso Gestión de cadena de talleres](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Casos-de-Uso:-Gesti%C3%B3n-de-cadena-de-taller-de-coches)
 
-## Planificación:
+### Planificación:
 
 Como bien indicamos en nuestra página web en el apartado de estructura, nuestro sueldo mensual es de 10.000€/mes por persona, como nuestra jornada laboral es de semana completa 8 horas al día, tenemos como resultado unas 240 horas mensuales pagadas a 40€ brutos.
 
@@ -36,7 +36,7 @@ Consideramos que cada la finalización de cada una de las iteraciones equivale a
 
 Cabe destacar que las dos primeras iteraciones son de mayor duración porque se estimó un riesgo debido al proceso de adaptación con el modelo trabajo que se está enseñando en la asignatura.
 
-### **FASE ELABORACIÓN:** Proporciona la línea base del sistema
+# **FASE ELABORACIÓN:** Proporciona la línea base del sistema
 
 ## Iteración 1:
 
@@ -50,7 +50,7 @@ La iteración ha sido finalizada en el plazo estimado, siendo aprobada la pull r
 
 Puedes consultar su documentación en [Iteracion 2](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-2), toda la información detallada relacionada con requisitos, análisis y diseño en el Visual Paradigm subido en [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz) y la implementación junto con el testing en este [repositorio](https://github.com/manuvillalba-uclm/ISO-II-Alumavic).
 
-### **FASE CONSTRUCCIÓN:** Capacidad operacional.
+# **FASE CONSTRUCCIÓN:** Capacidad operacional.
 
 ## Iteración 3 e Iteración 4:
 
@@ -111,4 +111,4 @@ En caso de retraso seguiremos reajustando la planificación pare ceñirnos a ell
 
 En esta fase hemos trabajado en el error que cometimos con Maven.
 
-### **FASE TRANSICIÓN:** Despliegue del sistema.
+# **FASE TRANSICIÓN:** Despliegue del sistema.
