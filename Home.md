@@ -77,6 +77,9 @@ Debido a un problema de familiarización y entendimiento con Maven, el proyecto 
 
 ## Iteración 5:
 
+La iteración no ha sido finalizada en el plazo estimado porque la aceptación del pull request se retrasó dos días, la pull request fue aprobada por el coordinador del grupo en el commit [Aprobada Pull Request Iteración 5](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/pull/7)
+
+Puedes consultar su documentación en [Iteracion 5](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-5), toda la información detallada relacionada con requisitos, análisis y diseño en el Visual Paradigm subido en [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz) y la implementación junto con el testing en este [repositorio](https://github.com/manuvillalba-uclm/ISO-II-Alumavic).
 
 
  
