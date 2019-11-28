@@ -3,10 +3,12 @@
 [Enunciado de práctica](https://campusvirtual.uclm.es/pluginfile.php/4665756/mod_resource/content/1/enunciadoPracticaESPv1.8.pdf)
 
 ## Creación de empresa
-Dado el enunciado de práctica anterior, el grupo C-02 de la asignatura ISO-II, creó la empresa de desarrollo software [Alumavic - web](https://sites.google.com/view/alumavic/p%C3%A1gina-principal?read_current=1), utilizando Google Sites se implementó su respectiva página web, creándose a su vez este repositorio en Github, en los cuales todos los integrantes del grupo junto al profesor de prácticas Ismael tienen acceso, se crea el Google Groups.
+Dado el enunciado de práctica anterior, el grupo C-02 de la asignatura ISO-II, creó la empresa de desarrollo software [Alumavic - web](https://sites.google.com/view/alumavic/p%C3%A1gina-principal?read_current=1), utilizando Google Sites se implementó su respectiva página web, creándose a su vez este repositorio en Github, en los cuales todos los integrantes del grupo junto al profesor de prácticas Ismael tienen acceso, también se crea el Google Groups.
 
 ## PUD:
-### Especificación requisitos usuario
+### **FASE INICAL:** Especificación requisitos usuario simplificada.
+Mediante el estudio del enunciado del ejercicio, el equipo ha identificado los siguientes requisitos funcionales a desarrollar:
+
  - **CD1 Reserva de boxes:** Los clientes pueden llamar para reservar un Box. El Jefe de taller es el encargado de controlar que los clientes lleguen a tiempo (si exceden 20 min de su reserva es cancelada) para mantener los boxes activos. Los boxes tienen diferentes estados (libre, reservado, ocupado, pidiendo, en espera, servidos, eserando, pagando y en preparación). Además se guardará el registro de boxes.
  - **CD2 Pedidos de piezas de recambio:** Los mecánicos seleccionan el Box en el que están trabajando y eligen (tras inspección) una serie de piezas que creen que van a utulizar en la reparación.
  - **CD3 Box, Almacén y Control de piezas de respuestas:** Se realiza una predicción de las piezas más utilziadas. Se actualiza el almacén en los boxes. El almacen realiza pedidos automáticos en base a un umbral por piezas consumidas.
@@ -49,15 +51,16 @@ Puedes consultar su documentación en [Iteracion 2](https://github.com/manuvilla
 
 Puedes consultar su documentación en [iteracion 3](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-3) y [Iteracion 4](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-4), con toda la información detallada relacionada con requisitos, análisis y diseño en el Visual Paradigm subido en [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz)
 
-Ambas iteraciones se han empezado a la vez, siguiendo la planificación. Debido a un **problema de entendimiento** durante las iteraciones los autores se intercambiaron las iteraciones. Puesto que estamos simulando el desarrollo de un proyecto, las únicas medidas que podemos adoptar es cambiar la planificación para que se ajuste a la realidad, ya que el autor de las iteraciones, en este proyecto, es irrelevante.
-En un proyecto real, habría que tomar medidas sobre la mala gestión de las iteraciones y también para revisar las vías de comunicación más frecuentemente.
-Además ambas iteraciones se han retrasado debido a unos riesgos no calculados relacionados con el uso de las herramientas que utilizamos(GitHub y Maven).
+Ambas iteraciones se han empezado a la vez, siguiendo la planificación. Debido a un **problema de entendimiento** durante las iteraciones los autores se intercambiaron las iteraciones. Puesto que estamos simulando el desarrollo de un proyecto, las únicas medidas que podemos adoptar es cambiar la planificación para que refleje la realidad, ya que el autor de las iteraciones, en esta situación, es irrelevante.
+En un proyecto real, habría que tomar medidas sobre la mala gestión de las iteraciones y también poner medios para que los integrantes del equipo tengan que revisar las vías de comunicación más frecuentemente y con mayor atención.
+Además ambas iteraciones se han retrasado debido a unos riesgos no calculados relacionados con el uso de las herramientas que utilizamos en nuestro entorno(GitHub y Maven).
+Puedes consultar la documentación en los siguientes enlaces: [Iteración 3](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-3) [Iteración 4](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-4)
 
 ### ACTUALIZACIÓN DE LA PLANIFICACIÓN
 
 ![planificacion 2](https://user-images.githubusercontent.com/56311421/69480724-56fb6800-0e0a-11ea-9b33-18f1681c3496.PNG)
 
-Debido a riesgos implevistos, la planificación ha consumido un día extra, sigue estado en plazo, pero hemos sufrido un aumento de coste del poyecto puesto que ha sido en el momento más crítico de este.
+Debido a los riesgos implevistos mencionados anteriormente, la planificación ha consumido un día extra, siguiendo estando en plazo, pero esto ha provocado un aumento en coste y esfuerzo.
 
 **Coste total del proyecto:** 6520€.
 
@@ -66,14 +69,17 @@ Debido a riesgos implevistos, la planificación ha consumido un día extra, sigu
 **Finalización del proyecto:** 27/11/2019 con posibles retrasos debido a riesgos no esperados, con un margen de maniobra de 2 días antes de la entrega.
 
 # **NOTA SOBRE LA ITERACIÓN 3:**
-Debido a un problema de familiarización y entendimiento con Maven, el proyecto ha ido desarrollandose **duplicando las clases entre módulos**, esto además de romper con todas las filosofías y buenas prácticas de dependencia e integración del proyecto, provocará diversos problemas a la hora de hacer Build en proyecto. Esta mala práctica también ha provocado que la Iteración 3 esté compuesta por sólo por clases repetidas, iteración que se nos queda descolgada ya que tenemos que aplicar una de las siguientes soluciones.
+Debido a un problema de familiarización y entendimiento con la herramienta Maven, el proyecto se ha desarrollado **duplicando las clases entre módulos**, esto además de romper con todas las filosofías y buenas prácticas de dependencia e integración del proyecto, provocará diversos problemas a la hora de hacer Build en siguientes iteraciones. Esta mala práctica también ha provocado que la Iteración 3 esté compuesta por sólo por clases repetidas, iteración que se queda descolgada porque posiblemente la tengamos que dejar vacía. 
 
 # **POSIBLES SOLUCIONES EN UN PROYECTO REAL:**
 
- - **Mediante Herencia:** Una de las soluciones que se han contemplado en clase de Laboratorio, que resulta menos intrusiva es hacer herencia de aquella clase que se quiere modificar, añadiendo aquellos atributos y/o metodos necesarios.
+ - **Mediante Herencia:** Una de las soluciones que se han contemplado es hacer herencia de aquella clase que se quiere modificar, añadiendo aquellos atributos y/o metodos necesarios.Resulta ser poco intrusiva.
 
- - **Correción de la Iteración:** Se avisaría al coordinador de proyecto para que planifique una nueva iteración, o una rectificación con aquella/s clases que se quieran mejorar/rectificar para que cumplan con los requisitos necesarios. La volveran a  implementar aquellas personas del proyecto que lo hicieron por primera vez. Cuando se finalizara se daría un aviso de que las clases han sido corregidas para continuar así con la planificación del proyecto
+ - **Correción de la Iteración:** Se avisaría al coordinador de proyecto para que planifique una nueva iteración, o una rectificación con aquella/s clases que se quieran mejorar/rectificar para que cumplan con los requisitos necesarios. La volveran a implementar aquellas personas del proyecto que lo hicieron por primera vez. Cuando se finalizara se daría un aviso de que las clases han sido corregidas para continuar así con la planificación del proyecto.
+
  - **Crear una nueva versión:** Pero se incumpliría la norma de integridad ya que no todas las personas del proyecto tendrían la misma versión de clase.
+
+En la iteración 7 se intentará aplicar una de estas soluciones para corregir el error.
 
 ## Iteración 5:
 
