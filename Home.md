@@ -24,6 +24,8 @@ Como bien indicamos en nuestra página web en el apartado de estructura, nuestro
 
 Durante el proyecto los integrantes del grupo que no estén trabajando sobre el mismo, están efectuando tareas independientes relacionadas con la empresa que no se reflejan en el presupuesto ni en la planificación.
 
+Consideramos que cada la finalización de cada una de las iteraciones equivale a obtener una versión superior de la aplicación que se está desarrollando. Para más información consulte [Versioning](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Versioning)
+
 ![imagen](https://user-images.githubusercontent.com/56311421/68798257-5cacbd00-0656-11ea-913e-8e046453f048.png)
 
 **Coste total del proyecto:** 5240€.
