@@ -92,6 +92,6 @@ Puedes consultar su documentación en [Iteracion 5](https://github.com/manuvilla
 
 ### ACTUALIZACIÓN DE LA PLANIFICACIÓN
 
-![planificacion 3](https://user-images.githubusercontent.com/56311421/69806235-b2e73780-11e2-11ea-9dc9-78f8c5c62bc7.PNG)
+![planificacion 3](https://user-images.githubusercontent.com/56311421/69826975-bfd14e80-1215-11ea-9df0-c5619544f147.PNG)
 
 
