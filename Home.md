@@ -94,4 +94,13 @@ Puedes consultar su documentación en [Iteracion 5](https://github.com/manuvilla
 
 ![planificacion 3](https://user-images.githubusercontent.com/56311421/69826975-bfd14e80-1215-11ea-9df0-c5619544f147.PNG)
 
+Debido a más riesgos no calculados, la planificación ha consumido varios días extra, siguiendo estando en plazo, pero esto ha provocado un aumento de esfuerzo significativo.
+
+**Coste total del proyecto:** 7160€.
+
+**Horas empleadas en el proyecto:** 240 Horas.
+
+**Finalización del proyecto:** 29/11/2019
+
+En caso de retraso seguiremos reajustando la planificación pare ceñirnos a ella. Como podemos comprobar a lo largo del proyecto han surgido imprevistos que, aunque teníamos días dispuestos para ello, han acabado consumiendose.
 
