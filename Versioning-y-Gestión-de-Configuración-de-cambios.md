@@ -8,7 +8,9 @@ En este proyecto tenemos un equipo encargado de la Gestión y configuración de 
 
 **Hemos definido como Elementos de Configuración:**
 1. Clases Java
-2. Documentos de texto
+2. Módulos Maven
+3. Archivos POM
+4. Documentos de texto
 
 **Nuestros criterios de evaluación** son que los nuevos Elementos de Configuración no creen conflictos y estén bien implementados, si alguna de estas características no se cumple, se dejará constancia de ello y se declinará cualquier cambio en el proyecto.
 
