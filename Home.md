@@ -73,10 +73,10 @@ Debido a los riesgos implevistos mencionados anteriormente, la planificación ha
 
 **Finalización del proyecto:** 27/11/2019 con posibles retrasos debido a riesgos no esperados, con un margen de maniobra de 2 días antes de la entrega.
 
-# **NOTA SOBRE LA ITERACIÓN 3:**
+### **NOTA SOBRE LA ITERACIÓN 3:**
 Debido a un problema de familiarización y entendimiento con la herramienta Maven, el proyecto se ha desarrollado **duplicando las clases entre módulos**, esto además de romper con todas las filosofías y buenas prácticas de dependencia e integración del proyecto, provocará diversos problemas a la hora de hacer Build en siguientes iteraciones. Esta mala práctica también ha provocado que la Iteración 3 esté compuesta por sólo por clases repetidas, iteración que se queda descolgada porque posiblemente la tengamos que dejar vacía. 
 
-# **POSIBLES SOLUCIONES EN UN PROYECTO REAL:**
+### **POSIBLES SOLUCIONES EN UN PROYECTO REAL:**
 
  - **Mediante Herencia:** Una de las soluciones que se han contemplado es hacer herencia de aquella clase que se quiere modificar, añadiendo aquellos atributos y/o metodos necesarios.Resulta ser poco intrusiva.
 
