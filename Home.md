@@ -5,7 +5,7 @@
 ## Creación de empresa
 Dado el enunciado de práctica anterior, el grupo C-02 de la asignatura ISO-II, creó la empresa de desarrollo software [Alumavic - web](https://sites.google.com/view/alumavic/p%C3%A1gina-principal?read_current=1), utilizando Google Sites se implementó su respectiva página web, creándose a su vez este repositorio en Github, en los cuales todos los integrantes del grupo junto al profesor de prácticas Ismael tienen acceso, también se crea el Google Groups.
 
-## PUD:
+# PUD:
 # **FASE INICAL:** Especificación requisitos usuario simplificada.
 Mediante el estudio del enunciado del ejercicio, el equipo ha identificado los siguientes requisitos funcionales a desarrollar:
 
