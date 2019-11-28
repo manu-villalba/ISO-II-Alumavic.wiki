@@ -81,6 +81,8 @@ La iteración no ha sido finalizada en el plazo estimado porque la aceptación d
 
 Puedes consultar su documentación en [Iteracion 5](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/wiki/Iteraci%C3%B3n-5), toda la información detallada relacionada con requisitos, análisis y diseño en el Visual Paradigm subido en [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz) y la implementación junto con el testing en este [repositorio](https://github.com/manuvillalba-uclm/ISO-II-Alumavic).
 
+### ACTUALIZACIÓN DE LA PLANIFICACIÓN
 
- 
+![planificacion 3](https://user-images.githubusercontent.com/56311421/69806235-b2e73780-11e2-11ea-9dc9-78f8c5c62bc7.PNG)
+
 
