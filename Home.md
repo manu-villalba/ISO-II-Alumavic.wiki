@@ -5,8 +5,8 @@
 ## Creación de empresa
 Dado el enunciado de práctica anterior, el grupo C-02 de la asignatura ISO-II, creó la empresa de desarrollo software [Alumavic - web](https://sites.google.com/view/alumavic/p%C3%A1gina-principal?read_current=1), utilizando Google Sites se implementó su respectiva página web, creándose a su vez este repositorio en Github, en los cuales todos los integrantes del grupo junto al profesor de prácticas Ismael tienen acceso, también se crea el Google Groups.
 
-# PUD:
 # **FASE INICAL:** Especificación requisitos usuario simplificada.
+## PUD:
 Mediante el estudio del enunciado del ejercicio, el equipo ha identificado los siguientes requisitos funcionales a desarrollar:
 
  - **CD1 Reserva de boxes:** Los clientes pueden llamar para reservar un Box. El Jefe de taller es el encargado de controlar que los clientes lleguen a tiempo (si exceden 20 min de su reserva es cancelada) para mantener los boxes activos. Los boxes tienen diferentes estados (libre, reservado, ocupado, pidiendo, en espera, servidos, eserando, pagando y en preparación). Además se guardará el registro de boxes.
