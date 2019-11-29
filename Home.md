@@ -128,6 +128,8 @@ Lamentablemente no hemos conseguido generar un UML a partir de nuestro proyecto 
 
 ![Dependencias Maven](https://user-images.githubusercontent.com/56063961/69861847-893d1780-1299-11ea-8d67-4a55ddbb2f4a.JPG)
 
+También las despendencias se ven representadas en [GitHub](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/network/dependencies)
+
 ### Plugin Jar:
 
 Tras poder hacer Build con exito del proyecto Maven. En el pom.xml general se ha implementado el maven-jar-plugin para que en la siguiente fase se puedan generar los .jar de los módulos de nuestro Maven.
