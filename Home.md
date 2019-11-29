@@ -147,6 +147,6 @@ Como resultado de proceso obtenemos los .jar dentro de los directorios target de
 
 Cabe destacar el éxito en la simulación del proyecto ya que se ha conseguido realizar un [mapeo 1:1](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/network) de las iteraciones y de los módulos.
 
-Puedes consultar el JavaDoc en [JavaDoc](file:///Users/angelvillago/Desktop/code/index.html)
+Puedes consultar el JavaDoc en [JavaDoc](https://drive.google.com/drive/folders/11nFk0oRukzi1m-zxEgoZTF2V_vJnZu2p)
 
 
