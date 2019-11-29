@@ -136,7 +136,7 @@ Tras poder hacer Build con exito del proyecto Maven. En el pom.xml general se ha
 
 ### Java Doc:
 
-Puedes consultar el JavaDoc en [JavaDoc](https://drive.google.com/drive/folders/11nFk0oRukzi1m-zxEgoZTF2V_vJnZu2p)
+Finalmente tenemos una documentación de las clases para que se puedan consultar, en este caso nuestras clases tienen poco contenido pero en un proyecto real habría información de interés. Puedes consultarse en el siguiente [enlace](https://drive.google.com/drive/folders/11nFk0oRukzi1m-zxEgoZTF2V_vJnZu2p).
 
 # **FASE TRANSICIÓN:** Despliegue del sistema.
 Si este proyecto fuera real, en esta fase cubriríamos la formación del cliente, dándole una línea de asistencia y corrigiendo los defectos que se encuentren en la entrega. En esta fase cubriremos el despliegue de los paquetes .jar.
