@@ -88,7 +88,7 @@ Debido a un problema de familiarización y entendimiento con la herramienta Mave
  - **Crear una nueva versión:** Pero se incumpliría la norma de integridad ya que no todas las personas del proyecto tendrían la misma versión de clase.
 
 En esta iteración es cuando el grupo ha entendido realmente el funcionamiento de Maven y su proposito, tomando nota de los errores cometidos para no cometerlos en futuros proyectos.
-En la iteración 7 se intentará aplicar una de estas soluciones para corregir el error.
+En la iteración 6 se intentará aplicar una de estas soluciones para corregir el error.
 
 ## Iteración 5:
 
@@ -111,7 +111,40 @@ Debido a más riesgos no calculados, la planificación ha consumido varios días
 En caso de retraso seguiremos reajustando la planificación pare ceñirnos a ella. Como podemos comprobar a lo largo del proyecto han surgido imprevistos que, aunque teníamos días dispuestos para ello, han acabado consumiendose.
 
 ## Iteración 6:
+En esta iteración pre-despliegue nuestra intención ha sido corregir aquellos fallos que hemos ido cometiendo a lo largo de las fases anteriores. Al no trabajar en un proyecto real y al hacerlo al unísono del aprendizaje de nuevas herramientas y metodologías, ha dificultado la detección de estos errores hasta las últimas fases del desarrollo Software. Entendemos que un proyecto real ésta no es la forma correcta de proceder ya que lo ideal sería detectar los riesgos antes o poco después de cometerlos, pero queremos demostrar que los contenidos se han comprendido poniéndoles solución y tomando nota para no cometerlos de nuevo en futuros proyectos.
 
-En esta fase hemos trabajado en el error que cometimos con Maven.
+### Iter3 1.1: 
+Para solucionar los errores de la Iteración 3, hemos optado por crear una clase nueva llamada Almacen_Automatic.java que hereda de Almacen, en ella se implementarían aquellos métodos y atributos relacionados con la Automatización del Almacen.
+Como el propio nombre del apartado indica, el módulo Maven se ha avanzado de versión después de aplicar dichos cambios, siguiendo con el versioning planificado.
+
+### Dependencias Maven:
+Mediante plantillas de dependencia en los pom.xml hemos marcado las dependencias entre los módulos que hemos ido implementado,atendiendo siempre a las diferentes versiones.
+
+![Dependency Template](https://user-images.githubusercontent.com/56063961/69861534-da004080-1298-11ea-9a9e-7acddbc83eb4.JPG)
+
+Este sería un ejemplo de una de estas plantillas, siendo este el pom.xml de Iter2 con dependencia al módulo Iter1
+
+Lamentablemente no hemos conseguido generar un UML a partir de nuestro proyecto Maven, pero con el árbol del proyecto nos podemos hacer una idea clara de las diferentes dependencias existentes.
+
+![Dependencias Maven](https://user-images.githubusercontent.com/56063961/69861847-893d1780-1299-11ea-8d67-4a55ddbb2f4a.JPG)
+
+### Plugin Jar:
+
+Tras poder hacer Build con exito del proyecto Maven. En el pom.xml general se ha implementado el maven-jar-plugin para que en la siguiente fase se puedan generar los .jar de los módulos de nuestro Maven.
+
+![Pluguin Jar](https://user-images.githubusercontent.com/56063961/69862524-dbcb0380-129a-11ea-994a-ba1f07e2257a.JPG)
+
+### Java Doc:
 
 # **FASE TRANSICIÓN:** Despliegue del sistema.
+Si este proyecto fuera real, en esta fase cubriríamos la formación del cliente, dándole una línea de asistencia y corrigiendo los defectos que se encuentren en la entrega. En esta fase cubriremos el despliegue de los paquetes .jar.
+
+Como en la Iteración anterior hemos implementado el maven-jar-plugin, es tan fácil como ejecutar el build "Package" del Lifecycle de nuestro proyecto Maven.
+
+![Packaging](https://user-images.githubusercontent.com/56063961/69863454-20579e80-129d-11ea-92e2-1894ceb2f258.JPG)
+
+Como resultado de proceso obtenemos los .jar dentro de los directorios target de cada uno de los módulos. Los archivos .jar estarán disponibles en el repositorio de [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz)
+
+Cabe destacar el éxito en la simulación del proyecto ya que se ha conseguido realizar un [mapeo 1:1](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/network) de las iteraciones y de los módulos.
+
+
