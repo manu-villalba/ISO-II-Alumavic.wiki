@@ -140,6 +140,8 @@ Tras poder hacer Build con exito del proyecto Maven. En el pom.xml general se ha
 
 Finalmente tenemos una documentación de las clases para que se puedan consultar, en este caso nuestras clases tienen poco contenido pero en un proyecto real habría información de interés. Puedes consultarse en el siguiente [enlace](https://drive.google.com/drive/folders/11nFk0oRukzi1m-zxEgoZTF2V_vJnZu2p).
 
+Para más información sobre los commit y el pull request de la [Iteración 6](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/pull/8)
+
 # **FASE TRANSICIÓN:** Despliegue del sistema.
 Si este proyecto fuera real, en esta fase cubriríamos la formación del cliente, dándole una línea de asistencia y corrigiendo los defectos que se encuentren en la entrega. En esta fase cubriremos el despliegue de los paquetes .jar.
 
@@ -149,7 +151,7 @@ Como en la Iteración anterior hemos implementado el maven-jar-plugin, es tan f�
 
 Como resultado de proceso obtenemos los .jar dentro de los directorios target de cada uno de los módulos. Los archivos .jar estarán disponibles en el repositorio de [Google Drive](https://drive.google.com/drive/u/0/folders/188GsPnV7expHQ2gmvzWxPDcyjbO7Ufnz)
 
-Cabe destacar el éxito en la simulación del proyecto ya que se ha conseguido realizar un [mapeo 1:1](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/network) de las iteraciones y de los módulos.
+Cabe destacar el éxito en la simulación del proyecto ya que se ha conseguido realizar un [mapeo 1:1](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/network) de las iteraciones y de los [módulos](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/network/dependencies).
 
 
 
