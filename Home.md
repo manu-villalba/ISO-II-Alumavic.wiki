@@ -136,6 +136,8 @@ Tras poder hacer Build con exito del proyecto Maven. En el pom.xml general se ha
 
 ### Java Doc:
 
+Puedes consultar el JavaDoc en [JavaDoc](https://drive.google.com/drive/folders/11nFk0oRukzi1m-zxEgoZTF2V_vJnZu2p)
+
 # **FASE TRANSICIÓN:** Despliegue del sistema.
 Si este proyecto fuera real, en esta fase cubriríamos la formación del cliente, dándole una línea de asistencia y corrigiendo los defectos que se encuentren en la entrega. En esta fase cubriremos el despliegue de los paquetes .jar.
 
@@ -147,6 +149,6 @@ Como resultado de proceso obtenemos los .jar dentro de los directorios target de
 
 Cabe destacar el éxito en la simulación del proyecto ya que se ha conseguido realizar un [mapeo 1:1](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/network) de las iteraciones y de los módulos.
 
-Puedes consultar el JavaDoc en [JavaDoc](https://drive.google.com/drive/folders/11nFk0oRukzi1m-zxEgoZTF2V_vJnZu2p)
+
 
 
