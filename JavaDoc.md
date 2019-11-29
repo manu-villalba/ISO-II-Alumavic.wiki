@@ -1,2 +1,1 @@
-[JavaDoc]
-file:///Users/angelvillago/Desktop/code/index.html
+Puedes consultar el JavaDoc en [JavaDoc](file:///Users/angelvillago/Desktop/code/index.html)
