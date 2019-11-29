@@ -153,6 +153,12 @@ Como resultado de proceso obtenemos los .jar dentro de los directorios target de
 
 Cabe destacar el éxito en la simulación del proyecto ya que se ha conseguido realizar un [mapeo 1:1](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/network) de las iteraciones y de los [módulos](https://github.com/manuvillalba-uclm/ISO-II-Alumavic/network/dependencies).
 
+# **CONCLUSIONES**
 
+Una vez terminada esta práctica hemos entendido el funcionamiento básico y el potencial del PUD y las herramientas que hemos untilizado. Pensamos que al inicio de esta práctica el escalón de dificultad es mayor, necesitando mucho conocimiento teórico para no hacer las cosas mal. A medida que hemos avanzado, el escalon iba reduciendose. Como sujerencia, nosotros pensamos que si se dedicase un par de sesiones a realizar un "mini" proyecto del estilo de esta práctica con la Agenda propuesta como ejercicio, el escalón inicial de dificultad sería menor.
+
+Estamos muy satisfechos con el resultado final de nuestra práctica puesto que se ha seguido la planificación en todo momento, y cuando no ha sido posible, se ha reajustado. Además que contamos con gran cantidad de documentación sobre la práctica: CheckList, Versioning, etc. Creemos que hemos cometido ciertos errores por falta de atención a la práctica o bien falta de conocimientos.
+
+Los recursos recomendados (libro de GitHub, Maven, etc) nos han sido muy útiles sobre todo, como decía antes, en la etapa inicial del proyecto.
 
 
